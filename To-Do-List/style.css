@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 320;
+}
+
+h1 {
+    text-align: center;
+}
+
+.input-selection {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+#taskInput {
+    flex: 1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+li {
+    list-style: none;
+    padding: 8;
+    background-color: #ecf0f1;
+    margin-bottom: 6px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
